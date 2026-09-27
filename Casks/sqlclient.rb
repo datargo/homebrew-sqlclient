@@ -2,8 +2,8 @@ cask "sqlclient" do
   # version und sha256 werden bei jedem Release von scripts/release.sh ersetzt.
   # Die beiden Zeilen deshalb bitte nicht von Hand umformatieren – das Skript erkennt sie
   # über ihren Anfang, nicht über eine Zeilennummer.
-  version "1.2.18"
-  sha256 "dcff18425bb2142799f227a2353a9ed7e2c31ffd6ac1f86a6b6e4e68fc3de3d2"
+  version "1.2.19"
+  sha256 "43e0db36011af840e69feeab5571d116f93bf56d76097e0f8b80981df1a8b2b0"
 
   url "https://dl.sqlclient.eu/sqlclient/sqlclient_#{version}_universal.dmg",
       verified: "dl.sqlclient.eu/sqlclient/"
